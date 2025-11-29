@@ -2,5 +2,7 @@
     "title":"ユキの部屋",
     "subTitle":"一个简陋的避风港",
     "avatarUrl":"https://avatars.githubusercontent.com/u/237422127?v=4",
-    "GMEEK_VERSION":"last"
+    "GMEEK_VERSION":"last",
+    "script":"<script src='https://blog.meekdai.com/Gmeek/plugins/GmeekTOC.js'></script><script src='https://blog.meekdai.com/Gmeek/plugins/lightbox.js'></script>"
+
 }
